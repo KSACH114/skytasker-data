@@ -7,7 +7,7 @@
   "last_attempt": {
     "attempt_id": "20270102T005317-1",
     "at": "2027-01-02T00:53:17+08:00",
-    "status": "reserved",
+    "status": "succeeded",
     "code": null,
     "retryable": null
   },
