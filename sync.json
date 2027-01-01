@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "business_timezone": "Asia/Shanghai",
+  "business_date": "2027-01-01",
+  "status_updated_at": "2027-01-01T19:10:11+08:00",
+  "sync": {
+    "state": "synced",
+    "attempt_count": 1,
+    "daily_limit": 15,
+    "last_attempt_at": "2027-01-01T19:10:11+08:00",
+    "last_success_at": "2027-01-01T19:10:11+08:00",
+    "last_success_for_business_date": "2027-01-01",
+    "last_attempt": {
+      "status": "succeeded",
+      "code": null,
+      "retryable": null
+    },
+    "next_retry_at": null
+  },
+  "data": {
+    "generation": "20270101-cf7bde37b9d1c5f1b05205f5f9316c6dbde0b3ae681d2bcd4ced907ae2d0eef2",
+    "snapshot_path": "snapshots/20270101-cf7bde37b9d1c5f1b05205f5f9316c6dbde0b3ae681d2bcd4ced907ae2d0eef2.json",
+    "snapshot_sha256": "977e9606b8dd5635ffdcd9a1caebcf41b28db69c48b900e08af84a79ab13c0b2",
+    "today": {
+      "date": "2027-01-01",
+      "state": "current"
+    },
+    "tomorrow": {
+      "date": "2027-01-02",
+      "state": "current"
+    }
+  }
+}

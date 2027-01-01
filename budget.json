@@ -1,0 +1,15 @@
+{
+  "schema_version": 2,
+  "business_timezone": "Asia/Shanghai",
+  "business_date": "2027-01-01",
+  "daily_limit": 15,
+  "attempt_count": 1,
+  "last_attempt": {
+    "attempt_id": "20270101T191011-1",
+    "at": "2027-01-01T19:10:11+08:00",
+    "status": "succeeded",
+    "code": null,
+    "retryable": null
+  },
+  "updated_at": "2027-01-01T19:10:11+08:00"
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "generation": "20261230-ba7f6079b02c3999a67f0195001d840bc39915e430465011f8acce2442035c93",
+  "business_timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-30T21:08:25+08:00",
+  "source": {
+    "request_date": "2026-12-30",
+    "fetched_at": "2026-12-30T21:08:25+08:00",
+    "response_today_date": "2026-12-30",
+    "response_tomorrow_date": "2026-12-31"
+  },
+  "days": {
+    "2026-12-30": {
+      "tasks": [
+        {
+          "date": "2026-12-30",
+          "quest_id": "meditate_prairie_butterfly",
+          "quest_cn": "在蝴蝶平原冥想"
+        },
+        {
+          "date": "2026-12-30",
+          "quest_id": "melt_10_darkstones",
+          "quest_cn": "净化10株黑暗植物"
+        },
+        {
+          "date": "2026-12-30",
+          "quest_id": "light_20_candles",
+          "quest_cn": "点燃20根蜡烛"
+        },
+        {
+          "date": "2026-12-30",
+          "quest_id": "spirit_passage1",
+          "quest_cn": "加入翻滚捣蛋鬼一起捣蛋！"
+        }
+      ]
+    },
+    "2026-12-31": {
+      "tasks": [
+        {
+          "date": "2026-12-31",
+          "quest_id": "make_a_new_acquaintance",
+          "quest_cn": "点亮一位玩家"
+        },
+        {
+          "date": "2026-12-31",
+          "quest_id": "wave_at_a_player",
+          "quest_cn": "向一位玩家招手"
+        },
+        {
+          "date": "2026-12-31",
+          "quest_id": "sit_at_a_bench_with_a_stranger",
+          "quest_cn": "和陌生人一起坐在长凳上"
+        },
+        {
+          "date": "2026-12-31",
+          "quest_id": "meditate_rain_rainend",
+          "quest_cn": "在雨林神殿的栖光雨潭旁冥想"
+        }
+      ]
+    }
+  }
+}

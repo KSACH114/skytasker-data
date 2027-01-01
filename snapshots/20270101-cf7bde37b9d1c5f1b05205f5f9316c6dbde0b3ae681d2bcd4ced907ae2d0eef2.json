@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "generation": "20270101-cf7bde37b9d1c5f1b05205f5f9316c6dbde0b3ae681d2bcd4ced907ae2d0eef2",
+  "business_timezone": "Asia/Shanghai",
+  "generated_at": "2027-01-01T19:10:11+08:00",
+  "source": {
+    "request_date": "2027-01-01",
+    "fetched_at": "2027-01-01T19:10:11+08:00",
+    "response_today_date": "2027-01-01",
+    "response_tomorrow_date": "2027-01-02"
+  },
+  "days": {
+    "2027-01-01": {
+      "tasks": [
+        {
+          "date": "2027-01-01",
+          "quest_id": "bow_at_a_player",
+          "quest_cn": "向一位玩家鞠躬"
+        },
+        {
+          "date": "2027-01-01",
+          "quest_id": "recharge_by_jellyfish",
+          "quest_cn": "在水母上恢复能量"
+        },
+        {
+          "date": "2027-01-01",
+          "quest_id": "receive_a_gift",
+          "quest_cn": "接受一位朋友的礼物"
+        },
+        {
+          "date": "2027-01-01",
+          "quest_id": "spirit_bookgift2",
+          "quest_cn": "找到并取回笔记本"
+        }
+      ]
+    },
+    "2027-01-02": {
+      "tasks": [
+        {
+          "date": "2027-01-02",
+          "quest_id": "meditate_dusk_crabfields",
+          "quest_cn": "在黑水港湾的沉船上冥想"
+        },
+        {
+          "date": "2027-01-02",
+          "quest_id": "pickup_30_wax",
+          "quest_cn": "收集30点烛火"
+        },
+        {
+          "date": "2027-01-02",
+          "quest_id": "recharge_by_shroom",
+          "quest_cn": "在荧光小菇旁恢复能量"
+        },
+        {
+          "date": "2027-01-02",
+          "quest_id": "spirit_boatrepair1",
+          "quest_cn": "清除船体上的黑暗"
+        }
+      ]
+    }
+  }
+}
